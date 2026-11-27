@@ -1,0 +1,2 @@
+# quick-exercises
+Daily practice
